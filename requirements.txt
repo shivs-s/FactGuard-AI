@@ -1,0 +1,50 @@
+# ============================================================
+#  FactGuard-AI — Python Dependencies
+#  Generated: 2026-04-01  |  Python 3.13 / .venv
+#
+#  Install all:
+#    .venv\Scripts\pip.exe install -r requirements.txt
+#
+#  Frozen full lockfile also available via:
+#    .venv\Scripts\pip.exe freeze > requirements.lock
+# ============================================================
+
+# ── Core Web Server ──────────────────────────────────────────
+fastapi==0.135.1
+uvicorn==0.41.0
+starlette==0.52.1
+python-multipart==0.0.22
+aiofiles==25.1.0
+websockets==16.0
+httpx==0.28.1
+aiohttp==3.13.3
+requests==2.32.5
+
+# ── Environment & Configuration ──────────────────────────────
+python-dotenv==1.2.2
+
+# ── Speech-to-Text (STT) ─────────────────────────────────────
+faster-whisper==1.2.1            # Offline STT (int8/CPU optimised)
+groq==1.1.2                      # Online STT via Groq Whisper API
+
+# ── NLP & Semantic Similarity ────────────────────────────────
+spacy>=3.8.0                     # Tokeniser, dependency parse, SVO
+sentence-transformers==5.3.0     # BAAI/bge-m3 embeddings
+transformers<5                   # HuggingFace backbone
+fastcoref==2.1.6                 # F-Coref coreference resolution
+torch==2.10.0                    # PyTorch CPU inference engine
+numpy==2.4.3
+
+# ── AI APIs (Online Mode) ────────────────────────────────────
+google-generativeai              # Gemini 1.5 Flash reasoning
+
+# ── Fact-Check & Search ──────────────────────────────────────
+duckduckgo-search>=5.3.0         # Fallback web consensus search
+beautifulsoup4>=4.12.0           # HTML snippet parsing
+
+# ── Utilities ────────────────────────────────────────────────
+pydantic==2.12.5
+python-dateutil==2.9.0.post0
+packaging==26.0
+tqdm==4.67.3
+regex==2026.2.28

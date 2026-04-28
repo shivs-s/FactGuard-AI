@@ -1,0 +1,2706 @@
+[
+  {
+    "text": "Monday comes after Sunday and marks the start of the workweek.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "There are seven days in a week: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, and Sunday.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The sky is blue during the day due to Rayleigh scattering.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The moon is a natural satellite, usually appearing white or gray.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Water is a liquid at room temperature and is considered wet.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The speed of light is 299,792,458 m/s",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Water boils at 100\u00b0C at standard pressure",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Earth is the third planet from the Sun",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Earth revolves around the Sun",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "DNA contains the genetic instructions for life",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Photosynthesis converts light energy into chemical energy",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Gravity causes objects to fall towards the center of the Earth",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Atoms are made of protons, neutrons, and electrons",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The universe is approximately 13.8 billion years old",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Machine learning is a subset of artificial intelligence",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Quantum computers use qubits instead of classical bits",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The UN Sustainable Development Goals target 2030",
+    "category": "Global News"
+  },
+  {
+    "text": "India is the most populous country in the world",
+    "category": "Global News"
+  },
+  {
+    "text": "The Paris Agreement aims to limit global warming",
+    "category": "Global News"
+  },
+  {
+    "text": "The global population surpassed 8 billion in late 2022",
+    "category": "Global News"
+  },
+  {
+    "text": "Renewable energy capacity is increasing globally",
+    "category": "Global News"
+  },
+  {
+    "text": "Inflation affected global economies significantly post-pandemic",
+    "category": "Global News"
+  },
+  {
+    "text": "Electric vehicle adoption is accelerating worldwide",
+    "category": "Global News"
+  },
+  {
+    "text": "Space exploration is seeing renewed interest from both public and private sectors",
+    "category": "Global News"
+  },
+  {
+    "text": "Cybersecurity threats are a growing global concern",
+    "category": "Global News"
+  },
+  {
+    "text": "Global supply chains remain vulnerable to geopolitical tensions",
+    "category": "Global News"
+  },
+  {
+    "text": "Antibiotics are used to treat bacterial infections, not viruses",
+    "category": "Health"
+  },
+  {
+    "text": "Regular exercise improves cardiovascular health",
+    "category": "Health"
+  },
+  {
+    "text": "Vaccines train the immune system to recognize and combat pathogens",
+    "category": "Health"
+  },
+  {
+    "text": "Smoking is a leading cause of preventable diseases",
+    "category": "Health"
+  },
+  {
+    "text": "A balanced diet provides essential nutrients for the body",
+    "category": "Health"
+  },
+  {
+    "text": "Sleep is crucial for cognitive function and physical recovery",
+    "category": "Health"
+  },
+  {
+    "text": "Mental health is an integral part of overall well-being",
+    "category": "Health"
+  },
+  {
+    "text": "Handwashing helps prevent the spread of infectious diseases",
+    "category": "Health"
+  },
+  {
+    "text": "High blood pressure is a major risk factor for heart disease",
+    "category": "Health"
+  },
+  {
+    "text": "Adequate hydration is necessary for bodily functions",
+    "category": "Health"
+  },
+  {
+    "text": "The chemical symbol for gold is Au.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Jupiter is the largest planet in our solar system.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Sound travels faster in water than in air.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The human skeleton consists of 206 bones in an adult.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Diamond is the hardest known natural mineral.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Oxygen is the most abundant element in the Earth's crust.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Light travels at a speed of approximately 300,000 kilometers per second in a vacuum.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Helium is the second most abundant element in the observable universe.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Mars is often called the Red Planet due to iron oxide on its surface.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The powerhouse of the cell is the mitochondria.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "An electron has a negative electrical charge.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Water expands when it freezes into ice.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The boiling point of water is lower at higher altitudes.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Venus is the hottest planet in our solar system.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The half-life of Carbon-14 is about 5,730 years.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Electromagnetic waves do not require a medium to propagate.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Isaac Newton formulated the laws of motion and universal gravitation.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Absolute zero is 0 Kelvin or -273.15 degrees Celsius.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The atomic number of carbon is 6.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Pluto was reclassified as a dwarf planet in 2006 by the IAU.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Mount Everest is the highest mountain above sea level.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Pacific Ocean is the largest and deepest of Earth's oceanic divisions.",
+    "category": "Geography"
+  },
+  {
+    "text": "Asia is the largest continent on Earth by land area.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Sahara is the largest hot desert in the world.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Amazon River is the largest river by discharge volume of water.",
+    "category": "Geography"
+  },
+  {
+    "text": "Russia is the largest country in the world by total area.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Vatican City is the smallest independent state in the world by area.",
+    "category": "Geography"
+  },
+  {
+    "text": "Australia is the only country that is also a continent.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Nile River is traditionally considered the longest river in the world.",
+    "category": "Geography"
+  },
+  {
+    "text": "Greenland is the world's largest island.",
+    "category": "Geography"
+  },
+  {
+    "text": "Antarctica is the coldest, driest, and windiest continent.",
+    "category": "Geography"
+  },
+  {
+    "text": "The equator divides the Earth into the Northern and Southern Hemispheres.",
+    "category": "Geography"
+  },
+  {
+    "text": "Lake Baikal in Russia is the world's deepest and oldest freshwater lake.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Mariana Trench is the deepest known point in the Earth's oceans.",
+    "category": "Geography"
+  },
+  {
+    "text": "Madagascar is the fourth largest island in the world.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Andes is the longest continental mountain range in the world.",
+    "category": "Geography"
+  },
+  {
+    "text": "Canada has the longest coastline of any country in the world.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Great Barrier Reef is the world's largest coral reef system.",
+    "category": "Geography"
+  },
+  {
+    "text": "Istanbul is a transcontinental city located in both Europe and Asia.",
+    "category": "Geography"
+  },
+  {
+    "text": "There are five recognized oceans: Atlantic, Pacific, Indian, Arctic, and Southern.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Great Wall of China was built over centuries to protect against invasions.",
+    "category": "History"
+  },
+  {
+    "text": "The Colosseum is an ancient amphitheatre located in Rome, Italy.",
+    "category": "History"
+  },
+  {
+    "text": "The pyramids of Giza were built as tombs for ancient Egyptian pharaohs.",
+    "category": "History"
+  },
+  {
+    "text": "World War II ended in 1945.",
+    "category": "History"
+  },
+  {
+    "text": "The printing press was invented by Johannes Gutenberg in the 15th century.",
+    "category": "History"
+  },
+  {
+    "text": "The Magna Carta was signed in 1215 in England.",
+    "category": "History"
+  },
+  {
+    "text": "The Renaissance was a period of cultural, artistic, and political rebirth in Europe.",
+    "category": "History"
+  },
+  {
+    "text": "The French Revolution began in 1789.",
+    "category": "History"
+  },
+  {
+    "text": "The Titanic sank during its maiden voyage in 1912 after hitting an iceberg.",
+    "category": "History"
+  },
+  {
+    "text": "Julius Caesar was assassinated on the Ides of March, 44 BC.",
+    "category": "History"
+  },
+  {
+    "text": "The Apollo 11 mission successfully landed humans on the Moon in 1969.",
+    "category": "History"
+  },
+  {
+    "text": "The Berlin Wall fell in 1989, leading to the reunification of Germany.",
+    "category": "History"
+  },
+  {
+    "text": "Genghis Khan founded the Mongol Empire, which became the largest contiguous empire in history.",
+    "category": "History"
+  },
+  {
+    "text": "The Industrial Revolution transitioned societies from agrarian to industrial manufacturing.",
+    "category": "History"
+  },
+  {
+    "text": "Alexander the Great created one of the largest empires of the ancient world by the age of thirty.",
+    "category": "History"
+  },
+  {
+    "text": "The Magna Carta established the principle that everyone, including the king, was subject to the law.",
+    "category": "History"
+  },
+  {
+    "text": "Nelson Mandela became South Africa's first black head of state in 1994.",
+    "category": "History"
+  },
+  {
+    "text": "The Cold War was a period of geopolitical tension between the US and the Soviet Union.",
+    "category": "History"
+  },
+  {
+    "text": "The Declaration of Independence was adopted by the Continental Congress on July 4, 1776.",
+    "category": "History"
+  },
+  {
+    "text": "Joan of Arc is considered a heroine of France for her role in the Hundred Years' War.",
+    "category": "History"
+  },
+  {
+    "text": "Vitamin C is essential for tissue repair and the production of neurotransmitters.",
+    "category": "Health"
+  },
+  {
+    "text": "The human body is composed of approximately 60% water.",
+    "category": "Health"
+  },
+  {
+    "text": "Lack of sleep can impair cognitive function and increase health risks.",
+    "category": "Health"
+  },
+  {
+    "text": "Penicillin was the first true antibiotic discovered by Alexander Fleming.",
+    "category": "Health"
+  },
+  {
+    "text": "Regular physical activity reduces the risk of cardiovascular diseases.",
+    "category": "Health"
+  },
+  {
+    "text": "Proteins are made up of amino acids.",
+    "category": "Health"
+  },
+  {
+    "text": "The liver is responsible for detoxifying chemicals and metabolizing drugs.",
+    "category": "Health"
+  },
+  {
+    "text": "Red blood cells carry oxygen from the lungs to the rest of the body.",
+    "category": "Health"
+  },
+  {
+    "text": "White blood cells are a key component of the human immune system.",
+    "category": "Health"
+  },
+  {
+    "text": "Insulin is a hormone produced by the pancreas that regulates blood sugar.",
+    "category": "Health"
+  },
+  {
+    "text": "A resting heart rate between 60 and 100 beats per minute is considered normal for adults.",
+    "category": "Health"
+  },
+  {
+    "text": "Type O negative blood is often called the universal donor.",
+    "category": "Health"
+  },
+  {
+    "text": "The skin is the largest organ of the human body.",
+    "category": "Health"
+  },
+  {
+    "text": "Calcium is essential for maintaining strong bones and teeth.",
+    "category": "Health"
+  },
+  {
+    "text": "UV radiation from the sun is the primary cause of skin cancer.",
+    "category": "Health"
+  },
+  {
+    "text": "Vaccinations prevent the spread of contagious diseases by providing acquired immunity.",
+    "category": "Health"
+  },
+  {
+    "text": "Cholesterol is a waxy substance found in the blood that is essential for building cells.",
+    "category": "Health"
+  },
+  {
+    "text": "High sodium intake is linked to increased blood pressure.",
+    "category": "Health"
+  },
+  {
+    "text": "Iron is a crucial component of hemoglobin in red blood cells.",
+    "category": "Health"
+  },
+  {
+    "text": "Endorphins are hormones that act as natural painkillers and mood elevators.",
+    "category": "Health"
+  },
+  {
+    "text": "The Constitution of India is the longest written constitution of any sovereign country.",
+    "category": "Polity"
+  },
+  {
+    "text": "New Delhi is the capital of India.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "India gained independence from British rule on August 15, 1947.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "The President of India is the ceremonial head of state.",
+    "category": "Polity"
+  },
+  {
+    "text": "The Prime Minister of India is the head of the government.",
+    "category": "Polity"
+  },
+  {
+    "text": "The Indian Parliament is bicameral, consisting of the Rajya Sabha and the Lok Sabha.",
+    "category": "Polity"
+  },
+  {
+    "text": "Mahatma Gandhi is widely recognized as the Father of the Nation in India.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "The Supreme Court of India is the highest judicial authority in the country.",
+    "category": "Polity"
+  },
+  {
+    "text": "The Reserve Bank of India (RBI) is the central bank of the country.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "India has 28 states and 8 Union territories.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "The right to vote in India is granted to citizens aged 18 and above.",
+    "category": "Polity"
+  },
+  {
+    "text": "The Election Commission of India is an autonomous constitutional authority.",
+    "category": "Polity"
+  },
+  {
+    "text": "Dr. B. R. Ambedkar was the principal architect of the Constitution of India.",
+    "category": "Polity"
+  },
+  {
+    "text": "The Ashoka Chakra has 24 spokes and is featured in the center of the Indian national flag.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "Hindi and English are the official languages used by the Central Government of India.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "A bill must be passed by both houses of Parliament and signed by the President to become law in India.",
+    "category": "Polity"
+  },
+  {
+    "text": "Panchayati Raj is the system of local self-government of villages in rural India.",
+    "category": "Polity"
+  },
+  {
+    "text": "The Chief Justice of India is appointed by the President.",
+    "category": "Polity"
+  },
+  {
+    "text": "Fundamental Rights are enshrined in Part III of the Indian Constitution.",
+    "category": "Polity"
+  },
+  {
+    "text": "The Indian economy is one of the fastest-growing major economies in the world.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "The United Nations was established in 1945 to maintain international peace and security.",
+    "category": "Global News"
+  },
+  {
+    "text": "The European Union is a political and economic union of European states.",
+    "category": "Global News"
+  },
+  {
+    "text": "The headquarters of the World Health Organization (WHO) is located in Geneva, Switzerland.",
+    "category": "Global News"
+  },
+  {
+    "text": "NATO stands for the North Atlantic Treaty Organization.",
+    "category": "Global News"
+  },
+  {
+    "text": "The International Space Station (ISS) is a multinational collaborative project.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The Olympics are an international sporting event held every four years.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Kyoto Protocol and the Paris Agreement are international treaties on climate change.",
+    "category": "Global News"
+  },
+  {
+    "text": "Pi is the ratio of a circle's circumference to its diameter.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "A triangle has three straight sides and three angles.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "The Pythagorean theorem states that a squared plus b squared equals c squared in a right-angled triangle.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "Zero is an even number.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "A prime number is only divisible by 1 and itself.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "The sum of the interior angles of a triangle is always 180 degrees.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "A hexagon is a polygon with six edges and six vertices.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "The square root of 64 is 8.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "Fibonacci sequence numbers are the sum of the two preceding ones.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "A perfect circle has 360 degrees.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "An equilateral triangle has all three sides of equal length.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "The area of a rectangle is length multiplied by width.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "There are 1000 millimeters in a meter.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "Calculus was independently developed by Isaac Newton and Gottfried Wilhelm Leibniz.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "The golden ratio is approximately equal to 1.618.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "Energy cannot be created or destroyed, only transformed.",
+    "category": "Physics"
+  },
+  {
+    "text": "Gravity is one of the four fundamental forces of nature.",
+    "category": "Physics"
+  },
+  {
+    "text": "Neutrons are subatomic particles with no net electric charge.",
+    "category": "Physics"
+  },
+  {
+    "text": "The Milky Way is a barred spiral galaxy.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The mass of an object is a measure of its inertia.",
+    "category": "Physics"
+  },
+  {
+    "text": "A black hole has a gravitational field so strong that nothing, not even light, can escape.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "Uranus rotates on an axis that is almost parallel to its orbital plane.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The speed of sound in dry air at 20 degrees Celsius is approximately 343 meters per second.",
+    "category": "Physics"
+  },
+  {
+    "text": "Friction is a force that opposes the relative motion of solid surfaces.",
+    "category": "Physics"
+  },
+  {
+    "text": "A telescope is an optical instrument that makes distant objects appear magnified.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The solar system consists of the Sun and the objects that orbit it.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "Sirius is the brightest star in Earth's night sky.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "Kinetic energy is the energy that an object possesses due to its motion.",
+    "category": "Physics"
+  },
+  {
+    "text": "The ozone layer absorbs most of the Sun's ultraviolet radiation.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The chemical symbol for iron is Fe.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Sodium chloride is commonly known as table salt.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Photosynthesis produces oxygen as a byproduct.",
+    "category": "Biology"
+  },
+  {
+    "text": "DNA stands for deoxyribonucleic acid.",
+    "category": "Biology"
+  },
+  {
+    "text": "The human brain contains approximately 86 billion neurons.",
+    "category": "Biology"
+  },
+  {
+    "text": "Hydrogen is the lightest element on the periodic table.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Acids turn blue litmus paper red.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "The neutral pH value at room temperature is 7.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Mammals are warm-blooded vertebrates that feed their young with milk.",
+    "category": "Biology"
+  },
+  {
+    "text": "The heart of a mammal has four chambers.",
+    "category": "Biology"
+  },
+  {
+    "text": "Carbon dioxide is a greenhouse gas.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Ribosomes are responsible for protein synthesis in cells.",
+    "category": "Biology"
+  },
+  {
+    "text": "Amphibians can live both in water and on land.",
+    "category": "Biology"
+  },
+  {
+    "text": "The noble gases include helium, neon, and argon.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Penicillin is derived from the Penicillium fungi.",
+    "category": "Biology"
+  },
+  {
+    "text": "The World Wide Web was invented by Tim Berners-Lee in 1989.",
+    "category": "Technology"
+  },
+  {
+    "text": "A byte typically consists of 8 bits.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Python is a high-level, interpreted programming language.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "The first electronic general-purpose computer was ENIAC.",
+    "category": "Technology"
+  },
+  {
+    "text": "Alan Turing is widely considered the father of theoretical computer science.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "HTML stands for HyperText Markup Language.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "An IP address serves to uniquely identify devices on a network.",
+    "category": "Technology"
+  },
+  {
+    "text": "Moore's law is the observation that the number of transistors in an IC doubles about every two years.",
+    "category": "Technology"
+  },
+  {
+    "text": "Linux is an open-source Unix-like operating system kernel.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Wi-Fi is a family of wireless network protocols.",
+    "category": "Technology"
+  },
+  {
+    "text": "A CPU is often referred to as the brain of the computer.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "The first computer mouse was made of wood.",
+    "category": "Technology"
+  },
+  {
+    "text": "Solid-state drives (SSDs) use flash memory to store data.",
+    "category": "Technology"
+  },
+  {
+    "text": "RAM stands for Random Access Memory.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Artificial Intelligence is the simulation of human intelligence by machines.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Inflation is the rate at which the general level of prices for goods and services is rising.",
+    "category": "Economics"
+  },
+  {
+    "text": "GDP stands for Gross Domestic Product.",
+    "category": "Economics"
+  },
+  {
+    "text": "Supply and demand are the most fundamental concepts of economics.",
+    "category": "Economics"
+  },
+  {
+    "text": "A monopoly exists when a specific person or enterprise is the only supplier of a particular commodity.",
+    "category": "Economics"
+  },
+  {
+    "text": "Microeconomics studies the behavior of individuals and firms.",
+    "category": "Economics"
+  },
+  {
+    "text": "Macroeconomics deals with the performance, structure, behavior, and decision-making of an economy as a whole.",
+    "category": "Economics"
+  },
+  {
+    "text": "Fiat money has no intrinsic value but is established as money by government regulation.",
+    "category": "Economics"
+  },
+  {
+    "text": "A bear market is characterized by falling stock prices.",
+    "category": "Finance"
+  },
+  {
+    "text": "A bull market is characterized by rising stock prices.",
+    "category": "Finance"
+  },
+  {
+    "text": "Interest is the charge for the privilege of borrowing money.",
+    "category": "Finance"
+  },
+  {
+    "text": "The Maya civilization was known for its logosyllabic script and advanced calendar.",
+    "category": "History"
+  },
+  {
+    "text": "Mount Kilimanjaro is the highest mountain in Africa.",
+    "category": "Geography"
+  },
+  {
+    "text": "The English Channel separates Southern England from Northern France.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Roman Empire fell in 476 AD.",
+    "category": "History"
+  },
+  {
+    "text": "The compass was invented in China during the Han Dynasty.",
+    "category": "History"
+  },
+  {
+    "text": "The Black Death was a devastating global epidemic of bubonic plague.",
+    "category": "History"
+  },
+  {
+    "text": "The capital of Japan is Tokyo.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Andes mountains run along the western edge of South America.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Panama Canal connects the Atlantic Ocean with the Pacific Ocean.",
+    "category": "Geography"
+  },
+  {
+    "text": "Leonardo da Vinci painted the Mona Lisa.",
+    "category": "History"
+  },
+  {
+    "text": "Antibodies are proteins produced by the immune system to neutralize pathogens.",
+    "category": "Health"
+  },
+  {
+    "text": "The average normal body temperature is generally accepted as 98.6 degrees Fahrenheit.",
+    "category": "Health"
+  },
+  {
+    "text": "Osteoporosis is a disease in which bone density and quality are reduced.",
+    "category": "Health"
+  },
+  {
+    "text": "Serotonin is a neurotransmitter that helps regulate mood and social behavior.",
+    "category": "Health"
+  },
+  {
+    "text": "The optic nerve transmits visual information from the retina to the brain.",
+    "category": "Health"
+  },
+  {
+    "text": "William Shakespeare wrote Hamlet.",
+    "category": "Literature"
+  },
+  {
+    "text": "The Louvre is an art museum in Paris.",
+    "category": "Arts"
+  },
+  {
+    "text": "A sonnet is a poem of fourteen lines.",
+    "category": "Literature"
+  },
+  {
+    "text": "Vincent van Gogh painted The Starry Night.",
+    "category": "Arts"
+  },
+  {
+    "text": "Haiku is a traditional form of Japanese poetry consisting of three lines.",
+    "category": "Literature"
+  },
+  {
+    "text": "The capital of Australia is Canberra.",
+    "category": "Geography"
+  },
+  {
+    "text": "The currency of the United Kingdom is the Pound Sterling.",
+    "category": "Geography"
+  },
+  {
+    "text": "Mount Fuji is an active volcano in Japan.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Dead Sea is a salt lake bordered by Jordan to the east and Israel to the west.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Rocky Mountains stretch from British Columbia to New Mexico.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Gobi Desert is a large desert region in Asia.",
+    "category": "Geography"
+  },
+  {
+    "text": "Lake Victoria is the largest lake in Africa.",
+    "category": "Geography"
+  },
+  {
+    "text": "The capital of Canada is Ottawa.",
+    "category": "Geography"
+  },
+  {
+    "text": "Iceland is a Nordic island country in the North Atlantic Ocean.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Seine is a major river in northwestern France.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Wright brothers invented the first successful airplane.",
+    "category": "History"
+  },
+  {
+    "text": "The Bronze Age was a historical period characterized by the use of bronze.",
+    "category": "History"
+  },
+  {
+    "text": "The Ottoman Empire was dissolved after World War I.",
+    "category": "History"
+  },
+  {
+    "text": "The signing of the Treaty of Versailles formally ended World War I.",
+    "category": "History"
+  },
+  {
+    "text": "The ancient city of Petra is located in present-day Jordan.",
+    "category": "History"
+  },
+  {
+    "text": "The Ming Dynasty ruled China for nearly 300 years.",
+    "category": "History"
+  },
+  {
+    "text": "The Rosetta Stone provided the key to deciphering Egyptian hieroglyphs.",
+    "category": "History"
+  },
+  {
+    "text": "The American Civil War lasted from 1861 to 1865.",
+    "category": "History"
+  },
+  {
+    "text": "The Renaissance began in Italy in the 14th century.",
+    "category": "History"
+  },
+  {
+    "text": "The Soviet Union collapsed in 1991.",
+    "category": "History"
+  },
+  {
+    "text": "Uruguay won the first FIFA World Cup in 1930.",
+    "category": "Sports History"
+  },
+  {
+    "text": "The core of the Earth is composed primarily of iron and nickel.",
+    "category": "Geology"
+  },
+  {
+    "text": "Ozone is a molecule composed of three oxygen atoms.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "A heptagon is a polygon with seven sides.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "The chemical symbol for Silver is Ag.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "The chemical symbol for Potassium is K.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "The first human to journey into outer space was Yuri Gagarin.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The Great Sphinx of Giza has the head of a human and the body of a lion.",
+    "category": "History"
+  },
+  {
+    "text": "Mount Vesuvius is best known for its eruption in AD 79 that buried Pompeii.",
+    "category": "Geography"
+  },
+  {
+    "text": "The speed of light in a vacuum is a universal physical constant.",
+    "category": "Physics"
+  },
+  {
+    "text": "Albert Einstein developed the theory of relativity.",
+    "category": "Physics"
+  },
+  {
+    "text": "Marie Curie was the first woman to win a Nobel Prize.",
+    "category": "History"
+  },
+  {
+    "text": "The atomic number of oxygen is 8.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "The atomic number of nitrogen is 7.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "The primary colors of light are red, green, and blue.",
+    "category": "Physics"
+  },
+  {
+    "text": "Saturn is the sixth planet from the Sun and is known for its rings.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "Neptune is the eighth and farthest-known Solar planet from the Sun.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The tallest building in the world as of 2024 is the Burj Khalifa.",
+    "category": "Technology"
+  },
+  {
+    "text": "Concrete is a composite material composed of fine and coarse aggregate bonded together with a fluid cement.",
+    "category": "Technology"
+  },
+  {
+    "text": "Photosynthesis occurs in the chloroplasts of plant cells.",
+    "category": "Biology"
+  },
+  {
+    "text": "Chlorophyll is the green pigment found in plants.",
+    "category": "Biology"
+  },
+  {
+    "text": "The nucleus is the control center of a eukaryotic cell.",
+    "category": "Biology"
+  },
+  {
+    "text": "Charles Darwin is known for his contributions to evolutionary biology.",
+    "category": "Biology"
+  },
+  {
+    "text": "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP).",
+    "category": "Biology"
+  },
+  {
+    "text": "An isotope of an element has the same number of protons but a different number of neutrons.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "A covalent bond involves the sharing of electron pairs between atoms.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "A semiconductor has an electrical conductivity value falling between that of a conductor and an insulator.",
+    "category": "Physics"
+  },
+  {
+    "text": "Quantum mechanics is a fundamental theory in physics that describes nature at the smallest scales.",
+    "category": "Physics"
+  },
+  {
+    "text": "The Big Bang theory is the prevailing cosmological model explaining the existence of the observable universe.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The capital of Brazil is Bras\u00edlia.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Amazon Rainforest is the world's largest tropical rainforest.",
+    "category": "Geography"
+  },
+  {
+    "text": "The currency of Japan is the Yen.",
+    "category": "Economics"
+  },
+  {
+    "text": "The currency of the European Union is the Euro.",
+    "category": "Economics"
+  },
+  {
+    "text": "The United States Constitution was adopted in 1787.",
+    "category": "History"
+  },
+  {
+    "text": "The Declaration of the Rights of Man and of the Citizen is a fundamental document of the French Revolution.",
+    "category": "History"
+  },
+  {
+    "text": "The United Kingdom consists of England, Scotland, Wales, and Northern Ireland.",
+    "category": "Geography"
+  },
+  {
+    "text": "The Gulf Stream is a warm Atlantic ocean current.",
+    "category": "Geography"
+  },
+  {
+    "text": "Earthquakes are measured using a seismometer.",
+    "category": "Geology"
+  },
+  {
+    "text": "The Richter scale is used to quantify the energy released by an earthquake.",
+    "category": "Geology"
+  },
+  {
+    "text": "A tsunami is a series of waves in a water body caused by the displacement of a large volume of water.",
+    "category": "Geology"
+  },
+  {
+    "text": "The stratosphere is the second major layer of Earth's atmosphere.",
+    "category": "Geology"
+  },
+  {
+    "text": "A meteor is the visible passage of a glowing meteoroid, micrometeoroid, comet or asteroid through Earth's atmosphere.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "Halley's Comet is a short-period comet visible from Earth every 75 to 76 years.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The Kuiper belt is a circumstellar disc in the outer Solar System.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "The Oort cloud is a theoretical cloud of predominantly icy planetesimals surrounding the Sun.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "DNA replication is the biological process of producing two identical replicas of DNA from one original DNA molecule.",
+    "category": "Biology"
+  },
+  {
+    "text": "RNA acts as a messenger carrying instructions from DNA for controlling the synthesis of proteins.",
+    "category": "Biology"
+  },
+  {
+    "text": "Meiosis is a special type of cell division of germ cells in sexually-reproducing organisms.",
+    "category": "Biology"
+  },
+  {
+    "text": "Mitosis is a part of the cell cycle in which replicated chromosomes are separated into two new nuclei.",
+    "category": "Biology"
+  },
+  {
+    "text": "A zygote is a eukaryotic cell formed by a fertilization event between two gametes.",
+    "category": "Biology"
+  },
+  {
+    "text": "The pH scale ranges from 0 to 14.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "An electron volt is a unit of energy commonly used in atomic and nuclear physics.",
+    "category": "Physics"
+  },
+  {
+    "text": "The strong nuclear force is the fundamental interaction that confines quarks into proton and neutron particles.",
+    "category": "Physics"
+  },
+  {
+    "text": "Electromagnetism is an interaction that occurs between particles with electric charge.",
+    "category": "Physics"
+  },
+  {
+    "text": "Thermodynamics is a branch of physics that deals with heat, work, and temperature.",
+    "category": "Physics"
+  },
+  {
+    "text": "The first law of thermodynamics is a version of the law of conservation of energy.",
+    "category": "Physics"
+  },
+  {
+    "text": "Entropy is a scientific concept as well as a measurable physical property that is most commonly associated with a state of disorder.",
+    "category": "Physics"
+  },
+  {
+    "text": "A vacuum is space devoid of matter.",
+    "category": "Physics"
+  },
+  {
+    "text": "Plasma is one of the four fundamental states of matter.",
+    "category": "Physics"
+  },
+  {
+    "text": "A solid has a fixed volume and shape.",
+    "category": "Physics"
+  },
+  {
+    "text": "A liquid has a fixed volume but adapts to the shape of its container.",
+    "category": "Physics"
+  },
+  {
+    "text": "A gas has neither a defined volume nor a defined shape.",
+    "category": "Physics"
+  },
+  {
+    "text": "Sublimation is the transition of a substance directly from the solid to the gas state.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Evaporation is a type of vaporization that occurs on the surface of a liquid.",
+    "category": "Physics"
+  },
+  {
+    "text": "Condensation is the change of the physical state of matter from the gas phase into the liquid phase.",
+    "category": "Physics"
+  },
+  {
+    "text": "The freezing point of water is 32 degrees Fahrenheit.",
+    "category": "Physics"
+  },
+  {
+    "text": "The boiling point of water is 212 degrees Fahrenheit at sea level.",
+    "category": "Physics"
+  },
+  {
+    "text": "An algorithm is a finite sequence of rigorous instructions to solve a class of specific problems.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "A database is an organized collection of data stored and accessed electronically.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Cryptography is the practice and study of techniques for secure communication.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "HTML elements are the building blocks of HTML pages.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "CSS describes how HTML elements are to be displayed on screen, paper, or in other media.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "JavaScript is a programming language that conforms to the ECMAScript specification.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "An Application Programming Interface (API) is a way for two or more computer programs to communicate with each other.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "A software bug is an error, flaw or fault in a computer program or system.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Open-source software is computer software that is released under a license in which the copyright holder grants users the rights to use, study, change, and distribute the software.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Cloud computing is the on-demand availability of computer system resources, especially data storage and computing power.",
+    "category": "Technology"
+  },
+  {
+    "text": "Virtual reality is a simulated experience that can be similar to or completely different from the real world.",
+    "category": "Technology"
+  },
+  {
+    "text": "Augmented reality is an interactive experience of a real-world environment where the objects that reside in the real world are enhanced by computer-generated perceptual information.",
+    "category": "Technology"
+  },
+  {
+    "text": "Machine learning algorithms build a model based on sample data to make predictions or decisions.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Deep learning is part of a broader family of machine learning methods based on artificial neural networks.",
+    "category": "Computer Science"
+  },
+  {
+    "text": "Blockchain is a growing list of records, called blocks, that are linked together using cryptography.",
+    "category": "Technology"
+  },
+  {
+    "text": "A cryptocurrency is a digital currency designed to work as a medium of exchange through a computer network.",
+    "category": "Technology"
+  },
+  {
+    "text": "A smartphone is a portable computer device that combines mobile telephone and computing functions into one unit.",
+    "category": "Technology"
+  },
+  {
+    "text": "The Global Positioning System (GPS) is a satellite-based radionavigation system.",
+    "category": "Technology"
+  },
+  {
+    "text": "A battery is a device consisting of one or more electrochemical cells with external connections for powering electrical devices.",
+    "category": "Technology"
+  },
+  {
+    "text": "An electric motor is an electrical machine that converts electrical energy into mechanical energy.",
+    "category": "Technology"
+  },
+  {
+    "text": "Solar power is the conversion of energy from sunlight into electricity.",
+    "category": "Technology"
+  },
+  {
+    "text": "Wind power is the use of air flow through wind turbines to mechanically power generators for electricity.",
+    "category": "Technology"
+  },
+  {
+    "text": "Nuclear power is the use of nuclear reactions to produce electricity.",
+    "category": "Technology"
+  },
+  {
+    "text": "The capital of France is Paris.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Atlantic Ocean is the second-largest of the world's five oceans.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "William Shakespeare was an English playwright, poet and actor.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The currency of Japan is the Japanese yen.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Great Wall of China is the longest man-made structure in the world.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Oxygen is a chemical element with the symbol O and atomic number 8.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The human skeleton consists of 206 bones in adulthood.",
+    "category": "Health"
+  },
+  {
+    "text": "A typical human heart beats around 100,000 times a day.",
+    "category": "Health"
+  },
+  {
+    "text": "Vitamin D is synthesized in the skin upon exposure to sunlight.",
+    "category": "Health"
+  },
+  {
+    "text": "Type O negative is the universal blood donor type.",
+    "category": "Health"
+  },
+  {
+    "text": "Type AB positive is the universal blood recipient type.",
+    "category": "Health"
+  },
+  {
+    "text": "Insulin regulates blood sugar levels in the body.",
+    "category": "Health"
+  },
+  {
+    "text": "The liver is the largest internal organ in the human body.",
+    "category": "Health"
+  },
+  {
+    "text": "An adult human brain weighs about 3 pounds.",
+    "category": "Health"
+  },
+  {
+    "text": "Dehydration can lead to fatigue, dizziness, and confusion.",
+    "category": "Health"
+  },
+  {
+    "text": "White blood cells are part of the immune system and help fight infections.",
+    "category": "Health"
+  },
+  {
+    "text": "The CDC recommends adults get at least 150 minutes of moderate-intensity aerobic activity per week.",
+    "category": "Health"
+  },
+  {
+    "text": "Cholesterol is a waxy substance found in your blood.",
+    "category": "Health"
+  },
+  {
+    "text": "Saturn is famous for its extensive ring system.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The speed of sound in dry air at 20\u00b0C is about 343 meters per second.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Mars is often called the Red Planet due to its iron oxide surface.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The Milky Way is the galaxy that contains our Solar System.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Diamond and graphite are both allotropes of carbon.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "A light-year is the distance light travels in one Julian year.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Mitochondria are often referred to as the powerhouse of the cell.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Charles Babbage is considered the father of the computer.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Python is a popular high-level programming language.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The internet is a global system of interconnected computer networks.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Black holes have gravitational pulls so strong that not even light can escape.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The summer Olympics are held every four years.",
+    "category": "Global News"
+  },
+  {
+    "text": "The United Nations was founded in 1945.",
+    "category": "Global News"
+  },
+  {
+    "text": "The World Health Organization is a specialized agency of the UN.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Euro is the official currency of many European Union member states.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Nobel Prizes are awarded annually in several categories.",
+    "category": "Global News"
+  },
+  {
+    "text": "Antarctica is the only continent without a native human population.",
+    "category": "Global News"
+  },
+  {
+    "text": "The G20 is an intergovernmental forum for the world's major economies.",
+    "category": "Global News"
+  },
+  {
+    "text": "Climate change continues to be a major topic in international politics.",
+    "category": "Global News"
+  },
+  {
+    "text": "The global semiconductor shortage has impacted numerous industries.",
+    "category": "Global News"
+  },
+  {
+    "text": "Artificial intelligence regulations are being actively discussed by governments worldwide.",
+    "category": "Global News"
+  },
+  {
+    "text": "The World Economic Forum holds its annual meeting in Davos, Switzerland.",
+    "category": "Global News"
+  },
+  {
+    "text": "The International Space Station involves collaboration from multiple countries.",
+    "category": "Global News"
+  },
+  {
+    "text": "Global birth rates have been gradually declining in many developed nations.",
+    "category": "Global News"
+  },
+  {
+    "text": "Remote work has become significantly more prevalent since 2020.",
+    "category": "Global News"
+  },
+  {
+    "text": "Russia is the largest country in the world by land area.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Vatican City is the smallest independent state in the world.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Amazon River is the second longest river in the world.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Tokyo is the capital and most populous city of Japan.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Statue of Liberty was a gift from France to the United States.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "English is the most spoken language in the world by total number of speakers.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "A leap year has 366 days instead of the usual 365.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The piano has 88 keys.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "There are 52 cards in a standard deck of playing cards.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Canberra is the capital city of Australia.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Eiffel Tower is located in Paris, France.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The human body consists of approximately 60 percent water.",
+    "category": "Health"
+  },
+  {
+    "text": "The freezing point of water is 0\u00b0C or 32\u00b0F.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The United Nations General Assembly is one of the six principal organs of the UN.",
+    "category": "Global News"
+  },
+  {
+    "text": "A standard piano keyboard has 52 white keys and 36 black keys.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Penicillin, discovered by Alexander Fleming, was the first true antibiotic.",
+    "category": "Health"
+  },
+  {
+    "text": "The International Monetary Fund (IMF) works to foster global monetary cooperation.",
+    "category": "Global News"
+  },
+  {
+    "text": "The continent of Africa is the second-largest continent in the world.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Scurvy is a disease caused by a severe deficiency of vitamin C.",
+    "category": "Health"
+  },
+  {
+    "text": "DNA is shaped like a double helix.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The World Bank provides loans and grants to the governments of low- and middle-income countries.",
+    "category": "Global News"
+  },
+  {
+    "text": "The first modern Olympic Games were held in Athens, Greece, in 1896.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The cheetah is the fastest land animal in the world.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "A triangle has three sides and three interior angles.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "An octopus has three hearts and blue blood.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The longest river in the world is the Nile River.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "An octopus has three hearts.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Great Pyramid of Giza is the oldest of the Seven Wonders of the Ancient World.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "A triangle is a polygon with three edges and three vertices.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "There are 50 states in the United States of America.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Statue of Liberty is located in New York Harbor.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Water covers approximately 71% of the Earth's surface.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Helium is lighter than air.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The Earth's inner core is primarily composed of iron and nickel.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "An electron carries a negative electrical charge.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The concept of zero was developed independently in several ancient civilizations.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The speed of light in a vacuum is approximately 300,000 kilometers per second.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Penicillin was discovered by Alexander Fleming.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Neutrons are subatomic particles with no net electrical charge.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The theory of general relativity was published by Albert Einstein in 1915.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The deepest part of the ocean is the Mariana Trench.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The Hubble Space Telescope was launched into low Earth orbit in 1990.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Vitamin C is important for a healthy immune system.",
+    "category": "Health"
+  },
+  {
+    "text": "The human skin is the body's largest organ.",
+    "category": "Health"
+  },
+  {
+    "text": "Regular physical activity can help prevent chronic diseases like diabetes and heart disease.",
+    "category": "Health"
+  },
+  {
+    "text": "Water makes up about 60% of the adult human body.",
+    "category": "Health"
+  },
+  {
+    "text": "Flossing daily helps prevent gum disease and tooth decay.",
+    "category": "Health"
+  },
+  {
+    "text": "Calcium is essential for building and maintaining strong bones.",
+    "category": "Health"
+  },
+  {
+    "text": "A fever is often a sign that the body is fighting off an infection.",
+    "category": "Health"
+  },
+  {
+    "text": "Protein is a macronutrient essential for building muscle mass.",
+    "category": "Health"
+  },
+  {
+    "text": "Vaccines work by stimulating the immune system to produce antibodies.",
+    "category": "Health"
+  },
+  {
+    "text": "Washing hands with soap and water is one of the most effective ways to prevent the spread of germs.",
+    "category": "Health"
+  },
+  {
+    "text": "Stress management techniques can improve mental and physical well-being.",
+    "category": "Health"
+  },
+  {
+    "text": "Adults typically need 7 to 9 hours of sleep per night for optimal health.",
+    "category": "Health"
+  },
+  {
+    "text": "The United Nations has 193 member states.",
+    "category": "Global News"
+  },
+  {
+    "text": "The World Cup is an international soccer tournament held every four years.",
+    "category": "Global News"
+  },
+  {
+    "text": "The International Monetary Fund works to foster global monetary cooperation.",
+    "category": "Global News"
+  },
+  {
+    "text": "The European Union is an economic and political union of 27 member states.",
+    "category": "Global News"
+  },
+  {
+    "text": "The World Trade Organization deals with the global rules of trade between nations.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Nobel Peace Prize is awarded in Oslo, Norway.",
+    "category": "Global News"
+  },
+  {
+    "text": "Global temperatures have been rising due to the greenhouse effect.",
+    "category": "Global News"
+  },
+  {
+    "text": "Artificial intelligence is rapidly transforming various global industries.",
+    "category": "Global News"
+  },
+  {
+    "text": "The global supply chain connects manufacturers, suppliers, and consumers worldwide.",
+    "category": "Global News"
+  },
+  {
+    "text": "Renewable energy sources include solar, wind, and hydroelectric power.",
+    "category": "Global News"
+  },
+  {
+    "text": "The COVID-19 pandemic caused significant global economic and social disruptions.",
+    "category": "Global News"
+  },
+  {
+    "text": "Space exploration missions are increasingly focusing on a return to the Moon and Mars.",
+    "category": "Global News"
+  },
+  {
+    "text": "Bees are found on every continent except Antarctica.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The shortest war in history lasted only 38 minutes between Britain and Zanzibar in 1896.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The human genome contains approximately 3 billion base pairs of DNA.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Proxima Centauri is the closest known star to the Sun.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The periodic table organizes chemical elements based on their atomic number.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "An electron carries a negative electric charge.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The first artificial Earth satellite, Sputnik 1, was launched in 1957.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Sound travels faster in water than it does in air.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Helium is the second lightest and second most abundant element in the observable universe.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "A byte usually consists of 8 bits of data.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Wi-Fi technology relies on radio waves to transmit information.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Skin is the largest organ of the human body.",
+    "category": "Health"
+  },
+  {
+    "text": "The human stomach produces hydrochloric acid to help digest food.",
+    "category": "Health"
+  },
+  {
+    "text": "Asthma is a chronic inflammatory disease of the airways.",
+    "category": "Health"
+  },
+  {
+    "text": "Type 2 diabetes is primarily characterized by insulin resistance.",
+    "category": "Health"
+  },
+  {
+    "text": "The femur is the longest and strongest bone in the human body.",
+    "category": "Health"
+  },
+  {
+    "text": "Saliva contains enzymes that begin the process of digestion in the mouth.",
+    "category": "Health"
+  },
+  {
+    "text": "The human eye blinks around 15 to 20 times per minute on average.",
+    "category": "Health"
+  },
+  {
+    "text": "Vitamins and minerals are essential micronutrients needed for various bodily functions.",
+    "category": "Health"
+  },
+  {
+    "text": "Tuberculosis is an infectious disease caused by Mycobacterium tuberculosis.",
+    "category": "Health"
+  },
+  {
+    "text": "Alzheimer's disease is the most common cause of dementia among older adults.",
+    "category": "Health"
+  },
+  {
+    "text": "The 2020 Summer Olympics were held in Tokyo, Japan in 2021 due to the pandemic.",
+    "category": "Global News"
+  },
+  {
+    "text": "Brexit refers to the withdrawal of the United Kingdom from the European Union.",
+    "category": "Global News"
+  },
+  {
+    "text": "The James Webb Space Telescope was launched in December 2021.",
+    "category": "Global News"
+  },
+  {
+    "text": "The COVID-19 pandemic was declared a global pandemic by the WHO in March 2020.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Nobel Peace Prize is awarded annually in Oslo, Norway.",
+    "category": "Global News"
+  },
+  {
+    "text": "The cryptocurrency Bitcoin was created by an unknown person or group using the name Satoshi Nakamoto.",
+    "category": "Global News"
+  },
+  {
+    "text": "The headquarters of the United Nations is located in New York City.",
+    "category": "Global News"
+  },
+  {
+    "text": "In 2023, India's Chandrayaan-3 successfully landed near the Moon's south pole.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Eurozone consists of European Union member states that have adopted the euro as their primary currency.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Pacific Ocean contains more than half of the free water on Earth.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "A standard modern piano has 52 white keys and 36 black keys.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The currency of the United Kingdom is the British Pound Sterling.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Colosseum is an ancient amphitheater located in the center of Rome, Italy.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The continent of Africa is the second-largest and second-most-populous continent.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Spanish language is the official language of more than 20 countries.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Antarctica is the coldest, windiest, and driest continent on Earth.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "A heptagon is a polygon with exactly seven sides and seven angles.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The boiling point of liquid nitrogen is approximately -196 degrees Celsius.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The Large Hadron Collider is the world's largest and most powerful particle accelerator.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "An electron carries a negative electric charge, while a proton carries a positive charge.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The process of cellular respiration produces ATP, the main energy currency of cells.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "A byte typically consists of eight bits of digital information.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The planet Venus rotates on its axis in the opposite direction to most planets.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Friction is a force that opposes the relative motion of solid surfaces sliding against each other.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The tectonic plates of the Earth are constantly moving at a rate of a few centimeters per year.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The epidermis is the outermost of the three main layers of human skin.",
+    "category": "Health"
+  },
+  {
+    "text": "Eating a diet rich in fruits and vegetables can lower the risk of chronic diseases.",
+    "category": "Health"
+  },
+  {
+    "text": "The human stomach produces hydrochloric acid to help digest food and kill pathogens.",
+    "category": "Health"
+  },
+  {
+    "text": "Regular flossing and brushing of teeth helps prevent periodontal disease and tooth decay.",
+    "category": "Health"
+  },
+  {
+    "text": "Folic acid is a B vitamin that is crucial for proper cell division and DNA synthesis.",
+    "category": "Health"
+  },
+  {
+    "text": "Sunscreen with an appropriate SPF rating helps protect the skin from harmful ultraviolet radiation.",
+    "category": "Health"
+  },
+  {
+    "text": "Asthma is a chronic inflammatory disease of the airways of the lungs.",
+    "category": "Health"
+  },
+  {
+    "text": "Calcium is a mineral that is vital for building and maintaining strong bones and teeth.",
+    "category": "Health"
+  },
+  {
+    "text": "A lack of dietary iron can lead to anemia, characterized by fatigue and weakness.",
+    "category": "Health"
+  },
+  {
+    "text": "The African Union comprises 55 member states located on the continent of Africa.",
+    "category": "Global News"
+  },
+  {
+    "text": "The ongoing shift towards remote work has transformed commercial real estate markets globally.",
+    "category": "Global News"
+  },
+  {
+    "text": "The expansion of the BRICS group of emerging economies indicates shifting global economic dynamics.",
+    "category": "Global News"
+  },
+  {
+    "text": "Global investments in artificial intelligence infrastructure have surged in recent years.",
+    "category": "Global News"
+  },
+  {
+    "text": "The World Bank provides financing and advice to developing countries for economic development.",
+    "category": "Global News"
+  },
+  {
+    "text": "The transition to electric vehicles is supported by expanding government subsidies and charging infrastructure.",
+    "category": "Global News"
+  },
+  {
+    "text": "Cyberattacks on critical infrastructure have prompted nations to increase cybersecurity spending.",
+    "category": "Global News"
+  },
+  {
+    "text": "Microplastics have been detected in various environments, raising concerns about their ecological impact.",
+    "category": "Global News"
+  },
+  {
+    "text": "The global tourism industry continues to adapt to changing travel behaviors post-pandemic.",
+    "category": "Global News"
+  },
+  {
+    "text": "Regularly brushing teeth helps prevent cavities and periodontal disease.",
+    "category": "Health"
+  },
+  {
+    "text": "The speed of sound is faster in water than it is in air.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The North Atlantic Treaty Organization (NATO) is an intergovernmental military alliance.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Mariana Trench is the deepest oceanic trench on Earth.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The pancreas produces insulin, which helps regulate blood glucose levels.",
+    "category": "Health"
+  },
+  {
+    "text": "Madrid is the capital city of Spain.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Colosseum is an ancient amphitheater located in Rome.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The closest star to Earth is the Sun.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The Kyoto Protocol was an international treaty extending the 1992 UNFCCC that committed state parties to reduce greenhouse gas emissions.",
+    "category": "Global News"
+  },
+  {
+    "text": "Rust is an iron oxide formed by the reaction of iron and oxygen.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The BRICS nations include Brazil, Russia, India, China, and South Africa.",
+    "category": "Global News"
+  },
+  {
+    "text": "Cryptocurrencies are digital or virtual currencies secured by cryptography.",
+    "category": "Global News"
+  },
+  {
+    "text": "Many countries are transitioning towards net-zero carbon emissions.",
+    "category": "Global News"
+  },
+  {
+    "text": "The Artemis program aims to return humans to the Moon.",
+    "category": "Global News"
+  },
+  {
+    "text": "Global tourism experienced a significant rebound after pandemic travel restrictions were lifted.",
+    "category": "Global News"
+  },
+  {
+    "text": "E-commerce has seen rapid global growth over the past decade.",
+    "category": "Global News"
+  },
+  {
+    "text": "Vitamin C is essential for the repair of tissue in all parts of the body.",
+    "category": "Health"
+  },
+  {
+    "text": "Calcium is important for building and maintaining strong bones.",
+    "category": "Health"
+  },
+  {
+    "text": "Yoga incorporates physical postures, breathing exercises, and meditation.",
+    "category": "Health"
+  },
+  {
+    "text": "Asthma is a chronic condition that affects the airways in the lungs.",
+    "category": "Health"
+  },
+  {
+    "text": "Brushing teeth twice a day helps prevent cavities and gum disease.",
+    "category": "Health"
+  },
+  {
+    "text": "The Eiffel Tower can be 15 cm taller during the summer due to thermal expansion.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "A day on Venus is longer than a year on Venus.",
+    "category": "Space Exploration"
+  },
+  {
+    "text": "Honey never spoils; archaeologists have found pots of honey in ancient Egyptian tombs that are over 3,000 years old.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Bananas are berries, but strawberries are not.",
+    "category": "Biology"
+  },
+  {
+    "text": "There are more trees on Earth than stars in the Milky Way galaxy.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Water can boil and freeze at the same time, a condition known as the triple point.",
+    "category": "Physics"
+  },
+  {
+    "text": "The shortest war in history was between Britain and Zanzibar in 1896, lasting 38 to 45 minutes.",
+    "category": "History"
+  },
+  {
+    "text": "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid of Giza.",
+    "category": "History"
+  },
+  {
+    "text": "Dead skin cells are a main ingredient in household dust.",
+    "category": "Biology"
+  },
+  {
+    "text": "Scotland has 421 words for snow.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Peanuts are not nuts, they are legumes.",
+    "category": "Biology"
+  },
+  {
+    "text": "Armadillo shells are bulletproof.",
+    "category": "Biology"
+  },
+  {
+    "text": "Firefighters use wetting agents to make water wetter.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The longest English word is 189,819 letters long.",
+    "category": "Literature"
+  },
+  {
+    "text": "Some cats are allergic to humans.",
+    "category": "Biology"
+  },
+  {
+    "text": "The unicorn is the national animal of Scotland.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Wombat feces are cube-shaped.",
+    "category": "Biology"
+  },
+  {
+    "text": "A jiffy is an actual unit of time.",
+    "category": "Physics"
+  },
+  {
+    "text": "The hashtag symbol is technically called an octothorpe.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The 100 folds in a chef's hat represent 100 ways to cook an egg.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "M&M stands for Mars and Murrie.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "A bolt of lightning contains enough energy to toast 100,000 slices of bread.",
+    "category": "Physics"
+  },
+  {
+    "text": "The inventor of the Pringles can is buried in one.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "A flock of crows is known as a murder.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The Twitter bird actually has a name, Larry.",
+    "category": "Technology"
+  },
+  {
+    "text": "Humans share 50% of their DNA with bananas.",
+    "category": "Biology"
+  },
+  {
+    "text": "If you point your car keys to your head, it increases the remote's signal range.",
+    "category": "Technology"
+  },
+  {
+    "text": "In Switzerland, it is illegal to own just one guinea pig.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Snails can sleep for three years.",
+    "category": "Biology"
+  },
+  {
+    "text": "Sloths can hold their breath longer than dolphins.",
+    "category": "Biology"
+  },
+  {
+    "text": "Blood donors in Sweden receive a text when their blood is used.",
+    "category": "Health"
+  },
+  {
+    "text": "It is impossible for most people to lick their own elbow.",
+    "category": "Biology"
+  },
+  {
+    "text": "A shrimp's heart is located in its head.",
+    "category": "Biology"
+  },
+  {
+    "text": "People say 'bless you' when you sneeze because your heart stops for a millisecond.",
+    "category": "Health"
+  },
+  {
+    "text": "Pigs cannot look up into the sky.",
+    "category": "Biology"
+  },
+  {
+    "text": "The 'sixth sick sheik's sixth sheep's sick' is believed to be the toughest tongue twister in the English language.",
+    "category": "Literature"
+  },
+  {
+    "text": "If you sneeze too hard, you could fracture a rib.",
+    "category": "Health"
+  },
+  {
+    "text": "Wearing headphones for just an hour could increase the bacteria in your ear by 700 times.",
+    "category": "Health"
+  },
+  {
+    "text": "In the course of an average lifetime, while sleeping you might eat around 70 assorted insects and 10 spiders, or more.",
+    "category": "Biology"
+  },
+  {
+    "text": "Some lipsticks contain fish scales.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Cat urine glows under a black-light.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "Like fingerprints, everyone's tongue print is different.",
+    "category": "Biology"
+  },
+  {
+    "text": "Rubber bands last longer when refrigerated.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "There are 293 ways to make change for a dollar.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "A shark is the only known fish that can blink with both eyes.",
+    "category": "Biology"
+  },
+  {
+    "text": "Almonds are a member of the peach family.",
+    "category": "Biology"
+  },
+  {
+    "text": "Maine is the only state in the USA with a one-syllable name.",
+    "category": "Geography"
+  },
+  {
+    "text": "There are only four words in the English language which end in 'dous': tremendous, horrendous, stupendous, and hazardous.",
+    "category": "Literature"
+  },
+  {
+    "text": "Words set in all capitals are harder to read than those with mixed case.",
+    "category": "Literature"
+  },
+  {
+    "text": "Los Angeles' full name is 'El Pueblo de Nuestra Senora la Reina de los Angeles de Porciuncula'.",
+    "category": "Geography"
+  },
+  {
+    "text": "A cat has 32 muscles in each ear.",
+    "category": "Biology"
+  },
+  {
+    "text": "An ostrich's eye is bigger than its brain.",
+    "category": "Biology"
+  },
+  {
+    "text": "Tigers have striped skin, not just striped fur.",
+    "category": "Biology"
+  },
+  {
+    "text": "The characters Bert and Ernie on Sesame Street were named after Bert the cop and Ernie the taxi driver in Frank Capra's 'It's a Wonderful Life'.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "A dime has 118 ridges around the edge.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "On a Canadian two-dollar bill, the flag flying over the Parliament building is an American flag.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "The giant squid has the largest eyes in the animal kingdom.",
+    "category": "Biology"
+  },
+  {
+    "text": "Whoopi Goldberg's real name is Caryn Elaine Johnson.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "Most dust particles in your house are made from dead skin.",
+    "category": "Health"
+  },
+  {
+    "text": "The present population of 5 billion plus people of the world is predicted to become 15 billion by 2080.",
+    "category": "Global News"
+  },
+  {
+    "text": "Stepping out of the house into the cold doesn't make you catch a cold, viruses do.",
+    "category": "Health"
+  },
+  {
+    "text": "Every time you lick a stamp, you consume 1/10 of a calorie.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "If you try to suppress a sneeze, you can rupture a blood vessel in your head or neck and die.",
+    "category": "Health"
+  },
+  {
+    "text": "More people are killed by donkeys annually than are killed in plane crashes.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "You share a birthday with at least 9 million other people in the world.",
+    "category": "General Knowledge"
+  },
+  {
+    "text": "If you keep your eyes open by force when you sneeze, you might pop an eyeball out.",
+    "category": "Health"
+  },
+  {
+    "text": "A crocodile cannot stick its tongue out.",
+    "category": "Biology"
+  },
+  {
+    "text": "Butterflies taste with their feet.",
+    "category": "Biology"
+  },
+  {
+    "text": "Elephants are the only animals that cannot jump.",
+    "category": "Biology"
+  },
+  {
+    "text": "Starfish do not have a brain.",
+    "category": "Biology"
+  },
+  {
+    "text": "Polar bears are left-handed.",
+    "category": "Biology"
+  },
+  {
+    "text": "An ant can lift 50 times its body weight.",
+    "category": "Biology"
+  },
+  {
+    "text": "The flea can jump up to 200 times its own height.",
+    "category": "Biology"
+  },
+  {
+    "text": "A cockroach can live for several weeks without its head.",
+    "category": "Biology"
+  },
+  {
+    "text": "Some worms will eat themselves if they cannot find any food.",
+    "category": "Biology"
+  },
+  {
+    "text": "Dolphins sleep with one eye open.",
+    "category": "Biology"
+  },
+  {
+    "text": "It is impossible to sneeze with your eyes open.",
+    "category": "Health"
+  },
+  {
+    "text": "The longest recorded flight of a chicken is 13 seconds.",
+    "category": "Biology"
+  },
+  {
+    "text": "Slugs have four noses.",
+    "category": "Biology"
+  },
+  {
+    "text": "Owls are the only birds that can see the color blue.",
+    "category": "Biology"
+  },
+  {
+    "text": "A giraffe can clean its ears with its 21-inch tongue.",
+    "category": "Biology"
+  },
+  {
+    "text": "The average person laughs 10 times a day.",
+    "category": "Health"
+  },
+  {
+    "text": "Mosquitoes have teeth.",
+    "category": "Biology"
+  },
+  {
+    "text": "A duck's quack doesn't echo, and no one knows why.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "The fingerprints of a koala are so indistinguishable from humans that they have on occasion been confused at a crime scene.",
+    "category": "Biology"
+  },
+  {
+    "text": "Apples, not caffeine, are more efficient at waking you up in the morning.",
+    "category": "Health"
+  },
+  {
+    "text": "Pearls melt in vinegar.",
+    "category": "Chemistry"
+  },
+  {
+    "text": "The original name for butterfly was flutterby.",
+    "category": "Literature"
+  },
+  {
+    "text": "Ketchup was sold in the 1830s as medicine.",
+    "category": "History"
+  },
+  {
+    "text": "Leonardo Da Vinci invented the scissors.",
+    "category": "History"
+  },
+  {
+    "text": "It takes about 20 seconds for a red blood cell to circle the whole body.",
+    "category": "Health"
+  },
+  {
+    "text": "The Great Wall of China is not visible from space without aid.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "Humans shed 40 pounds of skin in their lifetime.",
+    "category": "Health"
+  },
+  {
+    "text": "Grapes light up when you put them in the microwave.",
+    "category": "Physics"
+  },
+  {
+    "text": "The human brain takes in 11 million bits of information every second but is aware of only 40.",
+    "category": "Science/Tech"
+  },
+  {
+    "text": "A group of frogs is called an army.",
+    "category": "Biology"
+  },
+  {
+    "text": "Michelangelo sculpted the statue of David.",
+    "category": "Arts"
+  },
+  {
+    "text": "The persistence of memory is a famous painting by Salvador Dali.",
+    "category": "Arts"
+  },
+  {
+    "text": "Claude Monet was a founder of French Impressionist painting.",
+    "category": "Arts"
+  },
+  {
+    "text": "Frida Kahlo was a Mexican painter known for her many portraits and self-portraits.",
+    "category": "Arts"
+  },
+  {
+    "text": "The Sistine Chapel ceiling was painted by Michelangelo between 1508 and 1512.",
+    "category": "Arts"
+  },
+  {
+    "text": "Pel\u00e9 is the only football player to have won three FIFA World Cups.",
+    "category": "Sports History"
+  },
+  {
+    "text": "Jesse Owens won four gold medals at the 1936 Berlin Olympics.",
+    "category": "Sports History"
+  },
+  {
+    "text": "The Tour de France is an annual men's multiple-stage bicycle race primarily held in France.",
+    "category": "Sports History"
+  },
+  {
+    "text": "Roger Bannister was the first athlete to run a sub-four-minute mile in 1954.",
+    "category": "Sports History"
+  },
+  {
+    "text": "Compound interest is the addition of interest to the principal sum of a loan or deposit.",
+    "category": "Finance"
+  },
+  {
+    "text": "A dividend is a distribution of a portion of a company's earnings to its shareholders.",
+    "category": "Finance"
+  },
+  {
+    "text": "Diversification is a risk management strategy that mixes a wide variety of investments within a portfolio.",
+    "category": "Finance"
+  },
+  {
+    "text": "A mutual fund is a professionally managed investment fund that pools money from many investors.",
+    "category": "Finance"
+  },
+  {
+    "text": "Liquidity describes the degree to which an asset can be quickly bought or sold in the market without affecting its price.",
+    "category": "Finance"
+  },
+  {
+    "text": "Igneous rock is formed through the cooling and solidification of magma or lava.",
+    "category": "Geology"
+  },
+  {
+    "text": "Sedimentary rocks are formed by the accumulation or deposition of mineral or organic particles.",
+    "category": "Geology"
+  },
+  {
+    "text": "Metamorphic rocks arise from the transformation of existing rock types through heat and pressure.",
+    "category": "Geology"
+  },
+  {
+    "text": "The Earth's lithosphere is divided into tectonic plates that move across the surface.",
+    "category": "Geology"
+  },
+  {
+    "text": "Pangaea was a supercontinent that existed during the late Paleozoic and early Mesozoic eras.",
+    "category": "Geology"
+  },
+  {
+    "text": "George Orwell wrote the dystopian novel Nineteen Eighty-Four.",
+    "category": "Literature"
+  },
+  {
+    "text": "Jane Austen is the author of Pride and Prejudice.",
+    "category": "Literature"
+  },
+  {
+    "text": "The epic poem Odyssey is attributed to the ancient Greek poet Homer.",
+    "category": "Literature"
+  },
+  {
+    "text": "Mary Shelley wrote Frankenstein when she was 18 years old.",
+    "category": "Literature"
+  },
+  {
+    "text": "Gabriel Garc\u00eda M\u00e1rquez wrote One Hundred Years of Solitude, popularizing magic realism.",
+    "category": "Literature"
+  },
+  {
+    "text": "Opportunity cost is the value of the next best alternative forgone as the result of making a decision.",
+    "category": "Economics"
+  },
+  {
+    "text": "Comparative advantage is an economy's ability to produce a particular good or service at a lower opportunity cost.",
+    "category": "Economics"
+  },
+  {
+    "text": "A recession is a business cycle contraction when there is a general decline in economic activity.",
+    "category": "Economics"
+  },
+  {
+    "text": "The law of supply and demand combines two fundamental economic principles describing how changes in price affect supply and demand.",
+    "category": "Economics"
+  },
+  {
+    "text": "The Indian Space Research Organisation (ISRO) is the national space agency of India.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "The Ganges is a trans-boundary river of Asia which flows through India and Bangladesh.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "India is the world's largest democracy by population.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "The Green Revolution in India significantly increased agricultural production.",
+    "category": "Indian Affairs"
+  },
+  {
+    "text": "A republic is a form of government in which the country is considered a 'public matter', not the private concern or property of the rulers.",
+    "category": "Polity"
+  },
+  {
+    "text": "The separation of powers refers to the division of government responsibilities into distinct branches.",
+    "category": "Polity"
+  },
+  {
+    "text": "Universal suffrage gives the right to vote to all adult citizens.",
+    "category": "Polity"
+  },
+  {
+    "text": "A constitution is the aggregate of fundamental principles or established precedents that constitute the legal basis of a polity.",
+    "category": "Polity"
+  },
+  {
+    "text": "Checks and balances is a principle of government under which separate branches are empowered to prevent actions by other branches.",
+    "category": "Polity"
+  },
+  {
+    "text": "A polygon with eight sides is called an octagon.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "Euler's identity is an equality found in mathematics that has been compared to a Shakespearean sonnet.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "Calculus is the mathematical study of continuous change.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "An irrational number is a real number that cannot be expressed as a simple fraction.",
+    "category": "Mathematics"
+  },
+  {
+    "text": "Geometry is a branch of mathematics concerned with questions of shape, size, relative position of figures, and the properties of space.",
+    "category": "Mathematics"
+  }
+]
